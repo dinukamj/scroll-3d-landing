@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dinuka Gamage — DevOps engineer & builder. Cloud, automation, AI apps and interactive web." />
+  <title>Dinuka Gamage — Builder</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308090c'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-size='20' font-weight='800' fill='%23e0a83d' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://unpkg.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Three.js via importmap -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-mark">DG</span>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div id="progress"></div>
+
+  <!-- Fixed 3D canvas -->
+  <canvas id="scene"></canvas>
+
+  <!-- Top nav -->
+  <header class="nav">
+    <a class="brand" href="#hero">DINUKA<span>.</span>GAMAGE</a>
+    <nav class="nav-links">
+      <a href="#build">Work</a>
+      <a href="#projects">Selected</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="panel panel--hero">
+      <div class="hero-eyebrow reveal">DEVOPS · AUTOMATION · INTERACTIVE WEB</div>
+      <h1 class="hero-title">
+        <span class="line reveal">I build</span>
+        <span class="line reveal">things that</span>
+        <span class="line reveal accent">run themselves.</span>
+      </h1>
+      <p class="hero-sub reveal">Cloud infrastructure, autonomous systems, and the occasional very shiny website.</p>
+      <div class="scroll-hint reveal"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- WHAT I BUILD -->
+    <section id="build" class="panel panel--right">
+      <div class="panel-content">
+        <div class="section-index reveal">01 — Capabilities</div>
+        <h2 class="reveal">Infrastructure that<br/>doesn’t need babysitting.</h2>
+        <ul class="caps">
+          <li class="reveal"><strong>Cloud &amp; DevOps</strong><span>AWS architecture, auto-recovery, CI/CD, observability.</span></li>
+          <li class="reveal"><strong>Automation</strong><span>Bots, pipelines, self-healing systems, scheduled agents.</span></li>
+          <li class="reveal"><strong>AI applications</strong><span>LLM tools, lead-gen apps, voice &amp; vision products.</span></li>
+          <li class="reveal"><strong>Interactive web</strong><span>Three.js, shaders, motion design, premium front-ends.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section id="projects" class="panel panel--left">
+      <div class="panel-content">
+        <div class="section-index reveal">02 — Selected work</div>
+        <h2 class="reveal">A few things<br/>I’ve shipped.</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <span class="card-tag">Infrastructure</span>
+            <h3>Self-healing ERP</h3>
+            <p>Production ERP on AWS with multi-step Lambda auto-recovery, hot standby failover and SSM-driven deploys.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-tag">Automation</span>
+            <h3>Trading systems</h3>
+            <p>Live copy-trading bots across perps &amp; prediction markets — risk-bounded, fully automated execution.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-tag">AI product</span>
+            <h3>AI Design Studio</h3>
+            <p>Lead-gen PWA that redesigns a room from a photo, hides an instant estimate, and captures the lead.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-tag">Interactive</span>
+            <h3>3D experiences</h3>
+            <p>WebGL walkthroughs and scroll-driven sites — exactly like the one you’re reading right now.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="panel panel--center">
+      <div class="panel-content center">
+        <div class="section-index reveal">03 — Let’s build</div>
+        <h2 class="big reveal">Got something<br/>worth building?</h2>
+        <a class="cta reveal" href="mailto:hello@example.com">Start a conversation →</a>
+        <div class="footer-line reveal">© 2026 Dinuka Gamage · Built with Three.js + GSAP</div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
